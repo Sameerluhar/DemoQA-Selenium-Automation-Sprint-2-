@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [DemoQA Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="DemoQA Regression Tests(failed)">
+    <classes>
+      <class name="com.demoqa.tests.FormValidationTest">
+        <methods>
+          <include name="validEmailTest" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.demoqa.tests.FormValidationTest -->
+      <class name="com.demoqa.tests.CustomerDetailsTest">
+        <methods>
+          <include name="submitCustomerDetails"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.demoqa.tests.CustomerDetailsTest -->
+      <class name="com.demoqa.tests.PracticeFormEndToEndTest">
+        <methods>
+          <include name="completeRegistrationFlow"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.demoqa.tests.PracticeFormEndToEndTest -->
+    </classes>
+  </test> <!-- DemoQA Regression Tests(failed) -->
+</suite> <!-- Failed suite [DemoQA Automation Suite] -->

@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoQA Automation Suite">
+    <test name="DemoQA Regression Tests">
+        <classes>
+            <class name="com.demoqa.tests.HomePageTest"/>
+            <class name="com.demoqa.tests.ElementsTest"/>
+            <class name="com.demoqa.tests.CustomerDetailsTest"/>
+            <class name="com.demoqa.tests.FormValidationTest"/>
+            <class name="com.demoqa.tests.PracticeFormEndToEndTest"/>
+        </classes>
+    </test>
+</suite>
