@@ -1,113 +1,137 @@
-# 🚀 DemoQA Automation Testing Project
+# DemoQA Automation Testing Framework
 
-## 📌 Project Overview
+A web application automation testing project developed using **Java, Selenium WebDriver, TestNG, and Maven** to automate functional and end-to-end testing of the [DemoQA website](https://demoqa.com/).
 
-This project focuses on automating web application testing using Selenium WebDriver with Java.
+## 🚀 Project Overview
 
-The automation suite is developed to test selected functionalities of a web application. It covers different test scenarios to verify application behaviour, identify potential defects, and improve overall testing efficiency.
-
-The project follows a structured approach to test automation, including test execution, validation, and reporting.
-
-## 🎯 Project Objectives
-
-- Automate selected web application test scenarios.
-- Understand practical implementation of Selenium WebDriver.
-- Perform functional testing using Java.
-- Validate expected and actual application behaviour.
-- Identify and document defects.
-- Generate test execution reports.
+This project focuses on automating essential web application functionalities, validating user interactions, and identifying potential UI issues through automated test scripts.
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| ☕ Java | Programming language |
-| 🌐 Selenium WebDriver | Browser automation |
-| 🧪 TestNG | Test execution and management |
-| 📦 Maven | Dependency management |
-| 💻 Eclipse IDE | Development environment |
-| 🌍 ChromeDriver | Browser interaction |
+- **Programming Language:** Java 17
+- **Automation Tool:** Selenium WebDriver 4.55.0
+- **Testing Framework:** TestNG 7.11.0
+- **Build Management:** Apache Maven
+- **Browser:** Google Chrome
+- **IDE:** IntelliJ IDEA / Eclipse
 
-## 🧪 Application Under Test
+## ✨ Features & Test Scenarios
 
-**Application:** DemoQA
+### 1. Home Page Testing
+- Verify website page title.
+- Validate website URL.
+- Verify Elements section visibility.
 
-Used for practising functional and automation testing.
+### 2. Elements Module Testing
+- Radio button selection.
+- Add records to Web Tables.
+- Modal dialog verification.
 
-## ⚙️ Project Setup
+### 3. Customer Details Testing
+- Enter customer name.
+- Submit customer information.
+- Validate name, email, and address details.
 
-### Prerequisites
+### 4. Form Validation Testing
+- Validate email input.
+- Verify successful form submission.
+- Data-driven testing using TestNG DataProvider.
 
-- Java Development Kit (JDK)
-- Eclipse IDE
-- Maven
-- Google Chrome browser
-- Selenium WebDriver dependencies
+### 5. Practice Form End-to-End Testing
+- Automate student registration.
+- Enter personal information.
+- Select gender and hobbies.
+- Validate registration confirmation.
+- Test subject suggestion list interaction and UI behavior.
 
-### Installation Steps
-
-1. Download or clone the project repository.
-2. Open Eclipse IDE.
-3. Select **File → Import → Existing Maven Projects**.
-4. Browse and select the project folder.
-5. Allow Maven to download the required dependencies.
-6. Verify the browser driver configuration.
-7. Run the test classes using TestNG.
-
-## ▶️ Execution
-
-1. Open the project in Eclipse.
-2. Navigate to the test source folder.
-3. Select the required test class.
-4. Right-click the class.
-5. Select **Run As → TestNG Test**.
-6. Review the execution results in the TestNG console.
-
-## 📊 Test Documentation
-
-| Document | Description |
-|---|---|
-| 📋 Test Cases | Test scenarios and expected results |
-| 🐞 Bug Report | Identified issues and their details |
-| 📈 Test Report | Summary of test execution |
-| 📄 Execution Results | Pass/fail status of test cases |
-
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 DemoQAAutomation/
 │
 ├── src/
 │   └── test/
-│       └── java/
-│           └── Test Classes
+│       ├── java/
+│       │   └── com/demoqa/tests/
+│       │       ├── BaseTest.java
+│       │       ├── HomePageTest.java
+│       │       ├── ElementsTest.java
+│       │       ├── CustomerDetailsTest.java
+│       │       ├── FormValidationTest.java
+│       │       └── PracticeFormEndToEndTest.java
+│       │
+│       └── resources/
+│           └── testng.xml
 │
-├── test-output/
-│   └── TestNG Reports
-│
-├── pom.xml
-│
-└── README.md
+└── pom.xml
 ```
 
-## 📈 Key Learning Outcomes
+## ⚙️ Prerequisites
 
-- Practical experience with Selenium WebDriver.
-- Writing and executing automated test scripts.
-- Understanding TestNG annotations and assertions.
-- Managing project dependencies using Maven.
-- Analysing test execution results.
-- Preparing professional test documentation.
+Before running the project, ensure you have:
 
-## 👨‍💻 Author ##
-  Sameer Luhar
+- Java JDK 17 or later.
+- Apache Maven installed.
+- Google Chrome browser installed.
+- IntelliJ IDEA or Eclipse (recommended).
 
-BSc Information Technology Student
+## ▶️ Installation & Execution
 
-Interested in Software Testing, Quality Assurance, and Automation Testing.
+**Step 1: Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**Step 2: Navigate to the project directory**
+
+```bash
+cd DemoQAAutomation
+```
+
+**Step 3: Install dependencies**
+
+```bash
+mvn clean install
+```
+
+**Step 4: Execute automation test cases**
+
+```bash
+mvn test
+```
+
+The project uses Selenium Manager through Selenium WebDriver to manage the browser driver automatically.
+
+## 📊 Test Execution
+
+Test execution is configured through the TestNG XML suite:
+
+`src/test/resources/testng.xml`
+
+Maven Surefire Plugin executes the configured test classes.
+
+## 🎯 Project Objectives
+
+- Understand web application automation testing.
+- Implement Selenium WebDriver automation.
+- Perform functional and regression testing.
+- Validate UI elements and user interactions.
+- Develop reusable test scripts using TestNG.
+- Identify potential UI defects through automated testing.
+
+## 👨‍💻 Author
+
+**Sameer Luhar**
+
+GitHub: https://github.com/Sameerluhar
+
+LinkedIn: https://www.linkedin.com/in/Sameer-luhar/
 
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
 
-**Built as a practical learning project in Automation Testing.**
+**Project:** DemoQA Automation Testing Framework  
+**Version:** 1.0-SNAPSHOT  
+**Status:** Development / Testing
